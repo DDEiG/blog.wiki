@@ -1,4 +1,3 @@
-# Comment & Notification
 ## Requirement
 * 비회원은 게시글 하단의 댓글 목록을 볼 수 있다
 * 회원은 게시글 하단의 댓글을 작성할 수 있다
