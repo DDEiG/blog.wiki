@@ -10,6 +10,6 @@
 * 태그된 회원이 알림센터의 목록중 한개를 클릭하게되면, 해당 글의 댓글창으로 바로 이동하게되고, 알림표시는 사라지게 된다.
 
 ## ERD
-![image](https://github.com/DDEiG/blog/assets/72751903/45cf70f4-25f0-4f0d-bbc9-1e4859e88f5b)
+![image](https://github.com/DDEiG/blog/assets/72751903/3c0df3e8-627b-4b7d-863e-96809e25c78c)
 ## Class Diagram
 ## API
